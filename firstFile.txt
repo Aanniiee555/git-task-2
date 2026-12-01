@@ -1,10 +1,10 @@
   Line 1: Apple
-Line 2: Banana
+Line 2: Pineapple
 Line 3: Orange
-Line 4: Mango
+Line 4: Kiwi
 Line 5: Grapes
-Line 6: Lemon
+Line 6: Strawberry
 Line 7: Cherry
-Line 8: Peach
+Line 8: Apricot
 Line 9: Pear
 Line 10: Watermelon
