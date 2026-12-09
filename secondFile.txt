@@ -3,6 +3,10 @@ Line 2: Tuesday - modified in git_1
 Line 3: Wednesday
 Line 4: Thursday
 Line 5: Friday - modified in git_1
+Line 2: TUESDAY
+Line 3: Wednesday
+Line 4: Thursday
+Line 5: FRIDAY
 Line 6: Saturday
 Line 7: Sunday
 Line 8: January
