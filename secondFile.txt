@@ -1,8 +1,8 @@
   Line 1: Monday
-Line 2: Tuesday
+Line 2: TUESDAY
 Line 3: Wednesday
 Line 4: Thursday
-Line 5: Friday
+Line 5: FRIDAY
 Line 6: Saturday
 Line 7: Sunday
 Line 8: January
