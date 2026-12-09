@@ -1,8 +1,8 @@
   Line 1: Monday
-Line 2: Tuesday
+Line 2: Tuesday - modified in git_1
 Line 3: Wednesday
 Line 4: Thursday
-Line 5: Friday
+Line 5: Friday - modified in git_1
 Line 6: Saturday
 Line 7: Sunday
 Line 8: January
