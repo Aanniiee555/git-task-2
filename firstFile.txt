@@ -1,7 +1,7 @@
   Line 1: Apple
-Line 2: Banana
+Line 2: Pineapple
 Line 3: Orange
-Line 4: Mango
+Line 4: Kiwi
 Line 5: Grapes
 Line 6: Lemon
 Line 7: Cherry
