@@ -1,10 +1,14 @@
   Line 1: Apple
 Line 2: Blueberry
 Line 3: Orange
-Line 4: Kiwi
+Line 4: Mango
 Line 5: Grapes
 Line 6: Strawberry
 Line 7: Cherry
 Line 8: Apricot
+<<<<<<< HEAD
 Line 9: Melon
+=======
+Line 9: Lime
+>>>>>>> origin/git_1
 Line 10: Watermelon
